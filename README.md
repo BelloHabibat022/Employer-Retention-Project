@@ -5,7 +5,7 @@ This project focuses on analysing employee data to understand workforce retentio
 
 Using Microsoft Excel and Power Query, I cleaned and prepared the HR dataset, explored employee-related metrics, and developed an interactive dashboard to present insights into employee turnover across different demographic and organisational categories.
 
-Business Problem
+> **Business Problem**
 
 Employee attrition is an important concern for organisations seeking to maintain a stable workforce. However, understanding why employees leave requires examining workforce data across different employee characteristics and job-related factors.
 
