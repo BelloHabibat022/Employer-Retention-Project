@@ -21,7 +21,8 @@ Employee attrition is an important concern for organisations seeking to maintain
 
 Microsoft Excel
 
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/9e03de9a-cc53-4aee-91c6-a06ecc200aa1" />
+<img width="1600" height="695" alt="image" src="https://github.com/user-attachments/assets/edf539b7-bfab-4f82-b533-69d24704572e" />
+
 
 
 # Key activities included:
