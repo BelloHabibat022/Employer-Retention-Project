@@ -40,6 +40,9 @@ Microsoft Excel
 4. Average Age: 36.92
 5. Average Salary: $6,503
 
+## Recommendations
+Based on the findings, actionable recommendations are proposed to address employee attrition, strengthen retention strategies, and support better workforce management.
+
 
 
 <img width="1086" height="484" alt="image" src="https://github.com/user-attachments/assets/b0c1fe2c-0456-4147-8819-2b0faade7be8" />
