@@ -21,12 +21,23 @@ Employee attrition is an important concern for organisations seeking to maintain
 
 Microsoft Excel
 
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/9e03de9a-cc53-4aee-91c6-a06ecc200aa1" />
+
+
 # Key activities included:
 
 1. Inspecting dataset columns and data types.
 2. Checking data validity and completeness.
 3. Transforming columns into appropriate data types.
 4. Preparing the dataset for analysis and visualisation.
+
+# Key Performance Indicators
+
+1. Total Employees: 1,470
+2. Attrition Count: 237
+3. Attrition Rate: 16
+4. Average Age: 36.92
+5. Average Salary: $6,503
 
 
 
