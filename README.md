@@ -5,11 +5,11 @@ This project focuses on analysing employee data to understand workforce retentio
 
 Using Microsoft Excel and Power Query, I cleaned and prepared the HR dataset, explored employee-related metrics, and developed an interactive dashboard to present insights into employee turnover across different demographic and organisational categories.
 
-# Business Problem
+## Business Problem
 
 Employee attrition is an important concern for organisations seeking to maintain a stable workforce. However, understanding why employees leave requires examining workforce data across different employee characteristics and job-related factors.
 
-# Project Objectives
+## Project Objectives
 
 1. Analyse employee attrition and retention patterns.
 2. Examine employee turnover across departments and job roles.
@@ -17,7 +17,7 @@ Employee attrition is an important concern for organisations seeking to maintain
 4. Identify employee groups with higher attrition levels.
 5. Provide insights to support employee retention strategies.
 
-# Tools Used
+### Tools Used
 
 Microsoft Excel
 
@@ -25,14 +25,14 @@ Microsoft Excel
 
 
 
-# Key activities included:
+## Key activities included:
 
 1. Inspecting dataset columns and data types.
 2. Checking data validity and completeness.
 3. Transforming columns into appropriate data types.
 4. Preparing the dataset for analysis and visualisation.
 
-# Key Performance Indicators
+## Key Performance Indicators
 
 1. Total Employees: 1,470
 2. Attrition Count: 237
